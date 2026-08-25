@@ -1,0 +1,384 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+}
+
+.hero {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+}
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.property-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.property-card .badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 2;
+}
+
+.btn-primary {
+    background: linear-gradient(45deg, #667eea, #764ba2);
+    border: none;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(45deg, #5a67d8, #6b46c1);
+    transform: translateY(-1px);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.search-filters {
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.price-range {
+    background: linear-gradient(to right, #667eea, #764ba2);
+    height: 4px;
+    border-radius: 2px;
+}
+
+.filter-section {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.property-image {
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.review-card {
+    background: #f8f9fa;
+    border-left: 4px solid #667eea;
+}
+
+.stats-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 15px;
+}
+
+.chart-container {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.activity-log {
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid #f3f3f3;
+    border-top: 3px solid #3498db;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.table-responsive {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.btn-group .btn {
+    border-radius: 0;
+}
+
+.btn-group .btn:first-child {
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+.btn-group .btn:last-child {
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+.form-floating {
+    margin-bottom: 1rem;
+}
+
+.alert {
+    border-radius: 10px;
+    border: none;
+}
+
+.breadcrumb {
+    background: transparent;
+    padding: 0;
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+    content: "›";
+    font-size: 1.2em;
+    color: #6c757d;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .hero {
+        text-align: center;
+        padding: 40px 0;
+        min-height: 350px;
+    }
+    
+    .hero h1 {
+        font-size: 2rem;
+    }
+    
+    .hero p {
+        font-size: 1rem;
+    }
+    
+    .search-filters {
+        padding: 15px;
+        margin-bottom: 20px;
+    }
+    
+    .property-image {
+        height: 200px;
+    }
+    
+    .stats-card {
+        margin-bottom: 15px;
+    }
+    
+    .stats-card h3 {
+        font-size: 1.5rem;
+    }
+    
+    .card {
+        margin-bottom: 15px;
+    }
+    
+    .table-responsive {
+        font-size: 0.875rem;
+    }
+    
+    .btn-group {
+        flex-direction: column;
+    }
+    
+    .btn-group .btn {
+        border-radius: 5px !important;
+        margin-bottom: 5px;
+    }
+    
+    .filter-section {
+        padding: 15px;
+    }
+    
+    .navbar-brand {
+        font-size: 1.2rem;
+    }
+    
+    .property-card .card-body {
+        padding: 15px;
+    }
+    
+    .property-card .card-title {
+        font-size: 1.1rem;
+    }
+    
+    .review-card {
+        margin-bottom: 10px;
+        padding: 15px;
+    }
+    
+    .activity-item {
+        padding-left: 10px;
+        margin-bottom: 10px;
+    }
+    
+    .wishlist-header {
+        padding: 30px 0;
+    }
+    
+    .wishlist-header h1 {
+        font-size: 1.8rem;
+    }
+    
+    .added-date {
+        font-size: 0.7rem;
+        padding: 3px 8px;
+    }
+    
+    .booking-card {
+        margin-bottom: 15px;
+    }
+    
+    .phase-badge {
+        font-size: 0.75rem;
+        padding: 5px 8px;
+    }
+}
+
+@media (max-width: 576px) {
+    .container {
+        padding: 0 10px;
+    }
+    
+    .hero {
+        padding: 30px 0;
+        min-height: 300px;
+    }
+    
+    .hero h1 {
+        font-size: 1.8rem;
+        margin-bottom: 15px;
+    }
+    
+    .search-filters {
+        padding: 10px;
+    }
+    
+    .search-filters .row > div {
+        margin-bottom: 10px;
+    }
+    
+    .stats-card h3 {
+        font-size: 1.3rem;
+    }
+    
+    .stats-card p {
+        font-size: 0.9rem;
+    }
+    
+    .property-card .price {
+        font-size: 1.1rem;
+    }
+    
+    .property-card .card-body {
+        padding: 12px;
+    }
+    
+    .table-responsive {
+        font-size: 0.8rem;
+    }
+    
+    .table th,
+    .table td {
+        padding: 8px 5px;
+    }
+    
+    .btn {
+        font-size: 0.9rem;
+        padding: 8px 12px;
+    }
+    
+    .btn-sm {
+        font-size: 0.8rem;
+        padding: 5px 8px;
+    }
+    
+    .form-control,
+    .form-select {
+        font-size: 0.9rem;
+    }
+    
+    .modal-dialog {
+        margin: 10px;
+    }
+    
+    .wishlist-header h1 {
+        font-size: 1.5rem;
+    }
+    
+    .wishlist-actions {
+        top: 5px;
+        right: 5px;
+    }
+    
+    .added-date {
+        bottom: 5px;
+        left: 5px;
+        font-size: 0.65rem;
+    }
+    
+    .navbar-toggler {
+        padding: 4px 8px;
+        font-size: 1rem;
+    }
+    
+    .navbar-nav .nav-link {
+        padding: 8px 15px;
+    }
+    
+    .alert {
+        padding: 10px;
+        font-size: 0.9rem;
+    }
+    
+    .chart-container {
+        padding: 15px;
+    }
+    
+    .filter-section .row > div {
+        margin-bottom: 10px;
+    }
+    
+    .booking-card .row > div {
+        margin-bottom: 10px;
+    }
+}
+
+/* Tablet specific adjustments */
+@media (min-width: 769px) and (max-width: 991px) {
+    .stats-card h3 {
+        font-size: 1.7rem;
+    }
+    
+    .property-card .card-title {
+        font-size: 1.2rem;
+    }
+    
+    .table-responsive {
+        font-size: 0.9rem;
+    }
+}
